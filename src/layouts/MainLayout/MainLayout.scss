@@ -1,0 +1,11 @@
+.main-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg-paper);
+  color: var(--color-text-primary);
+
+  &__content {
+    flex: 1;
+  }
+}

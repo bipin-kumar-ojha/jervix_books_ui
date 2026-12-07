@@ -1,0 +1,99 @@
+.ebook-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+
+  &__backdrop {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(8, 34, 78, 0.55);
+    backdrop-filter: blur(4px);
+  }
+
+  &__panel {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 640px;
+    max-height: 88vh;
+    overflow-y: auto;
+    background-color: var(--color-bg-surface);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    box-shadow: var(--shadow-md);
+  }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+
+  &__title {
+    font-size: 26px;
+    color: var(--color-text-primary);
+  }
+
+  &__meta {
+    font-size: 13px;
+    color: var(--color-text-secondary);
+    margin-top: 4px;
+  }
+
+  &__close {
+    border: 1px solid var(--color-border-subtle);
+    background-color: var(--color-bg-ice);
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    font-size: 20px;
+    color: var(--color-text-primary);
+  }
+
+  &__body {
+    padding: 22px 0;
+  }
+
+  &__intro {
+    font-size: 14px;
+    color: var(--color-text-secondary);
+    margin-bottom: 18px;
+  }
+
+  &__chapters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  &__chapter {
+    padding: 10px 14px;
+    border-radius: var(--radius-sm);
+    background-color: var(--color-bg-ice);
+    border: 1px solid var(--color-border-subtle);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--color-text-primary);
+  }
+
+  &__footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 18px;
+    border-top: 1px solid var(--color-border-subtle);
+  }
+}
+
+@media (max-width: 640px) {
+  .ebook-modal__chapters {
+    grid-template-columns: 1fr;
+  }
+}

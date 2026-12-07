@@ -1,0 +1,159 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+
+  &__summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  &__stat-card {
+    background-color: var(--color-bg-surface);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-md);
+    padding: 22px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    box-shadow: var(--shadow-sm);
+
+    &--accent {
+      background: linear-gradient(145deg, var(--color-bg-ink) 0%, #0d3270 100%);
+      color: var(--color-text-inverse);
+
+      .dashboard__stat-label,
+      .dashboard__stat-link {
+        color: var(--color-accent-gold);
+      }
+    }
+  }
+
+  &__stat-label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text-secondary);
+  }
+
+  &__stat-value {
+    font-family: var(--font-serif);
+    font-size: 32px;
+    line-height: 1.15;
+  }
+
+  &__stat-link {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-accent-primary);
+    margin-top: 4px;
+  }
+
+  &__section-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    margin-bottom: 18px;
+  }
+
+  &__section-title {
+    font-size: 24px;
+    color: var(--color-text-primary);
+  }
+
+  &__books-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  &__empty-card {
+    background-color: var(--color-bg-surface);
+    border: 1px dashed var(--color-border-strong);
+    border-radius: var(--radius-md);
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  &__empty-title {
+    font-size: 20px;
+  }
+
+  &__empty-text {
+    font-size: 14px;
+    color: var(--color-text-secondary);
+    max-width: 560px;
+  }
+
+  &__empty-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 6px;
+  }
+
+  &__resumes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  &__resume-card {
+    background-color: var(--color-bg-surface);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-md);
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  &__theme-pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-accent-sky);
+    color: var(--color-accent-primary);
+  }
+
+  &__resume-title {
+    font-size: 18px;
+    color: var(--color-text-primary);
+  }
+
+  &__resume-person {
+    font-size: 13px;
+    color: var(--color-text-secondary);
+    flex: 1;
+  }
+}
+
+@media (max-width: 1100px) {
+  .dashboard {
+    &__books-grid {
+      grid-template-columns: 1fr;
+    }
+
+    &__resumes-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}
+
+@media (max-width: 720px) {
+  .dashboard {
+    &__summary-grid,
+    &__resumes-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+}

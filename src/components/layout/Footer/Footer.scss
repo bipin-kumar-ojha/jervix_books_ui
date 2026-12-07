@@ -1,0 +1,54 @@
+.site-footer {
+  margin-top: auto;
+  background-color: var(--color-bg-ink);
+  color: var(--color-text-inverse);
+  padding: 44px 0;
+  border-top: 1px solid var(--color-border-inverse);
+
+  &__inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 28px;
+  }
+
+  &__brand {
+    max-width: 340px;
+  }
+
+  &__brand-name {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.1;
+  }
+
+  &__brand-text {
+    margin-top: 8px;
+    font-size: 14px;
+    color: var(--color-text-inverse-muted);
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 14px;
+    color: var(--color-text-inverse-muted);
+  }
+
+  &__link {
+    &:hover {
+      color: var(--color-text-inverse);
+    }
+  }
+
+  &__meta {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--color-text-inverse-muted);
+  }
+}

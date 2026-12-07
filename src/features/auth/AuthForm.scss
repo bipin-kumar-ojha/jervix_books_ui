@@ -1,0 +1,113 @@
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  &__header {
+    margin-bottom: 4px;
+  }
+
+  &__title {
+    font-size: 28px;
+    color: var(--color-text-primary);
+    margin-bottom: 6px;
+  }
+
+  &__subtitle {
+    font-size: 14px;
+    color: var(--color-text-secondary);
+  }
+
+  &__error {
+    padding: 12px 14px;
+    border-radius: var(--radius-sm);
+    background-color: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  &__label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+  }
+
+  &__input-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  &__input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--color-border-strong);
+    background-color: var(--color-bg-ice);
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--color-text-primary);
+    transition: border-color var(--transition-fast),
+      background-color var(--transition-fast);
+
+    &:focus {
+      outline: 2px solid var(--color-accent-primary);
+      outline-offset: 1px;
+      background-color: var(--color-bg-surface);
+    }
+
+    &--password {
+      padding-right: 64px;
+    }
+  }
+
+  &__toggle-pw {
+    position: absolute;
+    right: 10px;
+    border: none;
+    background: transparent;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-accent-primary);
+    padding: 4px 6px;
+  }
+
+  &__checkbox-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+
+    input {
+      margin-top: 3px;
+      accent-color: var(--color-accent-primary);
+    }
+  }
+
+  &__footer {
+    padding-top: 8px;
+    border-top: 1px solid var(--color-border-subtle);
+    font-size: 14px;
+    color: var(--color-text-secondary);
+    text-align: center;
+  }
+
+  &__link {
+    color: var(--color-accent-primary);
+    font-weight: 600;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
